@@ -1,0 +1,94 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(185, 75%, 39%);
+    background-image: url(images/bg-pattern-bottom.svg);
+    /* A background image to add here */
+    background-repeat: no-repeat;
+    font-family: "Kumbh Sans", sans-serif;
+}
+
+main {
+    max-width: 350px;
+    background-color: hsl(225, 10%, 92%);
+    border-radius: 10px;
+}
+
+.bg-pattern-card {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.image-victor {
+    position: absolute;
+    top: 280px;
+    left: 620px;
+    border-radius: 50%;
+    border: 5px solid hsl(225, 10%, 92%);
+    margin-top: -50px;
+}
+
+div.images {
+    margin-bottom: 70px;
+}
+
+div.location-name-age {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-bottom: 1px solid hsla(227, 12%, 68%, 0.829);
+    padding-bottom: 20px;
+}
+
+span.name {
+    font-weight: 700;
+}
+
+span.age, div.location,small {
+    color: hsl(227, 10%, 46%);
+    font-weight: 500;
+}
+
+div.name-age {
+    display: flex;
+    gap: 10px;
+}
+
+div.numbers {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    padding: 20px 0;
+}
+
+div.followers, div.likes, div.photos {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+span.total {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+@media(min-width:375px) {
+    body{
+        font-size: 16px;
+    }
+}
+
+@media(min-width:1440px) {
+    body{
+        font-size: 20px;
+    }
+}
+
